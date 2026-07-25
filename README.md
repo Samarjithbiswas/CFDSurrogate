@@ -48,7 +48,7 @@ Airfoil geometries use the **NACA 4-digit series** (Abbott & von Doenhoff, 1959)
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/CFDSurrogate.git
+git clone https://github.com/Samarjithbiswas/CFDSurrogate.git
 cd CFDSurrogate
 pip install -e .
 ```
